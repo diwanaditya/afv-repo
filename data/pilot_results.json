@@ -1,0 +1,11 @@
+{
+  "2":  {"N": 2,  "failure_rate": 0.18, "mean_hr": 0.140, "std_hr": 0.284, "trials": 50},
+  "3":  {"N": 3,  "failure_rate": 0.32, "mean_hr": 0.187, "std_hr": 0.232, "trials": 50},
+  "4":  {"N": 4,  "failure_rate": 0.34, "mean_hr": 0.205, "std_hr": 0.198, "trials": 50},
+  "5":  {"N": 5,  "failure_rate": 0.32, "mean_hr": 0.176, "std_hr": 0.186, "trials": 50},
+  "6":  {"N": 6,  "failure_rate": 0.60, "mean_hr": 0.263, "std_hr": 0.208, "trials": 50},
+  "8":  {"N": 8,  "failure_rate": 0.58, "mean_hr": 0.298, "std_hr": 0.228, "trials": 50},
+  "10": {"N": 10, "failure_rate": 0.90, "mean_hr": 0.486, "std_hr": 0.237, "trials": 50},
+  "12": {"N": 12, "failure_rate": 1.00, "mean_hr": 0.538, "std_hr": 0.157, "trials": 50},
+  "16": {"N": 16, "failure_rate": 0.98, "mean_hr": 0.689, "std_hr": 0.167, "trials": 50}
+}
